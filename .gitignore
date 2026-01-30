@@ -1,0 +1,67 @@
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+temp/
+tmp/
+
+# TypeScript cache
+*.tsbuildinfo
+tsconfig.tsbuildinfo
+
+# Vitest cache
+.vitest/
+coverage/
+
+# Logs
+logs/
+*.log
+*.log.*
+debug.log
+error.log
+
+# Runtime files
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS/system files
+.DS_Store
+Thumbs.db
+
+# Local files created by TSX or nodemon
+*.local
+.cache/
+.cache/*
+.tsx-cache/
+.tsx-cache/*
+nodemon-debug.log
+
+# Crash dumps
+*.dmp
+
+# Temporary upload files or generated content
+uploads/
+*.tmp
+
+# Optional: ignore compiled JS in src if output mistakenly appears there
+src/**/*.js
+src/**/*.js.map
